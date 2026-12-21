@@ -1,5 +1,12 @@
 # Unlock-flagship-animation-and-features-realme-p3-ultra-without-pc
 Unlock flagship animations, live blurs, and edge contour strokes on Realme P3 Ultra (RMX5030IN) without PC or root. Back up data first, downgrade to Realme UI 6, run the Shizuku &amp; TransitionPlayer scripts (tp-start.sh / tp.sh) to apply your tier and blur settings, then update back to Realme UI 7 to keep them.
+
+## Required Downloads
+* **Realme UI 6 Rollback Package (`RMX5030`):** [Download Official ZIP](https://download.c.realme.com/flash/Rollbackpack/RMX5030/1767_sign_RMX5030_11_A_OTA_0500_all_hq8vj1_00011011.zip)
+* **aShell You:** [Download latest APK from GitHub Releases](https://github.com/DP-Hridayan/aShellYou/releases/latest)
+* 
+
+
 # Unlock Flagship Animation and Features — Realme P3 Ultra Without PC
 
 A **non-root** Shizuku & **aShell You** guide for the **Realme P3 Ultra (`RMX5030`)** to unlock flagship-tier animations (`persist.sys.oplus.anim_level 1`), live material blurs, and edge contour strokes without a PC, bootloader unlock, or root access.
